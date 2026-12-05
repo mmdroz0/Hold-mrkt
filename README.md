@@ -1,4 +1,4 @@
-# PORTAL — Telegram Mini App / Stage 2
+# Hold mrkt — Telegram Mini App / Stage 2
 
 ## Included
 - Telegram Web App SDK initialization (`ready`, `expand`, theme integration).
@@ -20,8 +20,7 @@ pip install -r requirements.txt
 
 Set `BOT_TOKEN` on the server (never in frontend JavaScript or source control):
 ```powershell
-$env:BOT_TOKEN="123456:YOUR_REAL_TOKEN"
-uvicorn server:app --host 0.0.0.0 --port 8000
+$env:BOT_TOKEN=1780244566:XHjp0uSbahbpdZjb6dUKtOFRkr1W2YVAamw 
 ```
 Then open http://127.0.0.1:8000 for a visual preview. Login requires opening through Telegram.
 
