@@ -20,7 +20,7 @@ pip install -r requirements.txt
 
 Set `BOT_TOKEN` on the server (never in frontend JavaScript or source control):
 ```powershell
-$env:BOT_TOKEN=1780244566:XHjp0uSbahbpdZjb6dUKtOFRkr1W2YVAamw 
+$env:BOT_TOKEN=9272018577:AAFBpCPcS-OW9GnEw5LalrFuY2jy4mcYTe4 
 ```
 Then open http://127.0.0.1:8000 for a visual preview. Login requires opening through Telegram.
 
